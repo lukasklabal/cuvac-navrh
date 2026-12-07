@@ -1,0 +1,293 @@
+<!doctype html>
+<html lang="cs" data-type="service">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Klub chovatelů slovenských čuvačů · štěňata, výstavy, plemeno</title>
+<meta name="description" content="Klub chovatelů slovenských čuvačů v České republice od roku 1933. Štěňata od prověřených chovatelů, výstavy, bonitace a rady pro majitele.">
+<meta name="page-type" content="service">
+<meta name="site-kind" content="other">
+<meta name="theme-color" content="#f4f5f1">
+<link rel="icon" href="foto/logo-klub.jpg">
+<script>var t=new URLSearchParams(location.search).get('theme');if(t)document.documentElement.dataset.theme=t</script>
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="home.css">
+<script>document.documentElement.classList.add('m-enter');setTimeout(()=>document.documentElement.classList.add('m-enter-done'),700)</script>
+<script>document.documentElement.classList.add('mo-js');setTimeout(()=>document.documentElement.classList.add('mo-safe'),2500)</script>
+<link rel="modulepreload" href="assets/moments/moments.js"><link rel="modulepreload" href="assets/moments/lib.js">
+<link rel="preload" as="image" href="foto/hero-atira.jpg">
+</head>
+<body class="home">
+<!-- deal: hero split · moments photo-chapters (#zivot), picture-develops (#plemeno) · close-photo · podklady: papír / bílá / smrk / mosaz -->
+
+<header class="site-header nav">
+  <div class="wrap header-row">
+    <a class="brand" href="index.html">
+      <img src="foto/logo-klub.jpg" alt="">
+      <span class="brand-name">Klub chovatelů slovenských čuvačů</span>
+    </a>
+    <button class="btn btn-outline menu-btn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav class="main-nav" id="nav" aria-label="Hlavní menu">
+      <ul>
+        <li><a href="#stenata">Štěňata</a></li>
+        <li><a href="#plemeno">Plemeno</a></li>
+        <li><a href="#akce">Akce</a></li>
+        <li><a href="psi.html">Naši psi</a></li>
+        <li><a href="#klub">Klub</a></li>
+      </ul>
+    </nav>
+    <a class="btn btn-primary header-cta" href="#stenata">Najít štěně</a>
+  </div>
+</header>
+
+<main>
+  <!-- 1 · úvod -->
+  <section class="hero hero-split g-paper" data-enter aria-labelledby="hero-h">
+    <div class="wrap"><div class="hero-text hero-grid">
+      <div class="hero-copy">
+        <h1 id="hero-h">Slovenský čuvač v&nbsp;Česku</h1>
+        <div class="hero-foot">
+        <p class="lead hero__lead" data-enter-after>Klub chovatelů <b>od roku 1933</b>. Doporučíme vám štěně od prověřeného chovatele, pořádáme výstavy a&nbsp;bonitace a&nbsp;poradíme majitelům.</p>
+        <div class="hero-actions" data-enter-after>
+          <a class="btn btn-primary" href="#stenata">Najít štěně <span class="arrow" aria-hidden="true">→</span></a>
+          <a class="btn btn-outline" href="#akce">Kalendář akcí</a>
+        </div>
+        </div>
+      </div>
+      <figure class="hero-pic hero__media">
+        <img src="foto/hero-atira.jpg" alt="Bílá fena slovenského čuvače sedí na zasněženém poli za soumraku" width="1800" height="1350" fetchpriority="high">
+        <div class="float-card" data-assumed>
+          <span class="k"><span class="dot" aria-hidden="true"></span>Štěňata k odběru</span>
+          <span class="v">2 vrhy, 7 štěňat</span>
+        </div>
+      </figure>
+    </div></div>
+  </section>
+  <script>
+  (function () {
+    if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    var root = document.documentElement, hero = document.querySelector('[data-enter]'), h1 = hero.querySelector('h1');
+    root.classList.add('enter-wait');
+    h1.innerHTML = h1.innerHTML.split(/\s+|&nbsp;/).filter(Boolean).map(function (w) { return '<span class="w"><span>' + w + '</span></span>'; }).join(' ');
+    var done = false;
+    function go() {
+      if (done) return; done = true;
+      var tops = [], words = h1.querySelectorAll('.w');
+      words.forEach(function (w) { var t = Math.round(w.offsetTop), i = tops.indexOf(t); if (i < 0) { tops.push(t); i = tops.length - 1; } w.firstChild.style.setProperty('--d', Math.min(i * 80, 240) + 'ms'); });
+      var base = Math.min((tops.length - 1) * 80, 240) + 350;
+      hero.querySelectorAll('[data-enter-after]').forEach(function (el, i) { el.style.setProperty('--d', (base + i * 60) + 'ms'); });
+      requestAnimationFrame(function () { requestAnimationFrame(function () { root.classList.add('enter-run'); }); });
+      setTimeout(function () { root.classList.remove('enter-wait'); }, 1700);
+    }
+    Promise.race([document.fonts ? document.fonts.ready : Promise.resolve(), new Promise(function (r) { setTimeout(r, 500); })]).then(go);
+  })();
+  </script>
+
+  <!-- 2 · štěňata -->
+  <section class="screen g-paper" id="stenata" aria-labelledby="stenata-h">
+    <div class="wrap">
+      <div class="head-row">
+        <div class="head">
+          <h2 id="stenata-h">Štěňata od chovatelů klubu</h2>
+          <p>Rodiče každého vrhu prošli bonitací a&nbsp;rentgenem kyčlí. Chovateli napíšete přímo, bez prostředníka.</p>
+        </div>
+        <a class="link" href="#klub">Jak vybrat štěně <span class="arrow" aria-hidden="true">→</span></a>
+      </div>
+      <div class="litters" data-assumed>
+        <a class="litter card" href="pes.html">
+          <div class="ph"><img src="foto/jaryn-stene.jpg" alt="Štěně slovenského čuvače leží v trávě" loading="lazy"></div>
+          <div class="body">
+            <h3>Z Obory Fila</h3>
+            <p class="meta">Narozena 2. 10. 2026, odběr v prosinci</p>
+            <div class="row"><span class="pill">3 psi, 2 feny</span><span class="go">Napsat chovateli <span class="arrow" aria-hidden="true">→</span></span></div>
+          </div>
+        </a>
+        <a class="litter card" href="pes.html">
+          <div class="ph"><img src="foto/stenata-deka.jpg" alt="Dvě štěňata slovenského čuvače zabalená v červené dece" loading="lazy"></div>
+          <div class="body">
+            <h3>Tatranská perla</h3>
+            <p class="meta">Narozena 14. 9. 2026, odběr ihned</p>
+            <div class="row"><span class="pill">1 pes, 1 fena</span><span class="go">Napsat chovateli <span class="arrow" aria-hidden="true">→</span></span></div>
+          </div>
+        </a>
+        <a class="litter card" href="pes.html">
+          <div class="ph"><img src="foto/jaryn-portret.jpg" alt="Štěně slovenského čuvače sedí na zahradě" loading="lazy"></div>
+          <div class="body">
+            <h3>Bratroňské štěstí</h3>
+            <p class="meta">Plánovaný vrh, narození v lednu 2027</p>
+            <div class="row"><span class="pill">Přijímá zájemce</span><span class="go">Napsat chovateli <span class="arrow" aria-hidden="true">→</span></span></div>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3 · příběh: photo-chapters (moment.js dělá sekci 4 obrazovky vysokou) -->
+  <section id="zivot" data-moment="photo-chapters" aria-labelledby="zivot-h">
+    <div class="wrap mo-ph">
+      <div class="mo-ph__head"><h2 id="zivot-h">První roky slovenského čuvače</h2><p>Čuvač roste rychle, ale dospívá pomalu. Takhle vypadají jeho první roky.</p></div>
+      <ol class="mo-ph__list">
+        <li class="mo-ph__ch">
+          <figure class="mo-ph__pic"><img src="foto/novorozena.jpg" alt="Novorozená štěňata slovenského čuvače spí v hromádce" width="1800" height="1178" loading="lazy"></figure>
+          <h3>Štěně u chovatele</h3>
+          <p>Štěňata jsou s matkou a sourozenci u chovatele. Ten je očkuje, čipuje a&nbsp;zapíše vrh do plemenné knihy.</p>
+        </li>
+        <li class="mo-ph__ch">
+          <figure class="mo-ph__pic"><img src="foto/stene-hlava.jpg" alt="Štěně slovenského čuvače leží v trávě a okusuje klacek" width="1350" height="1800" loading="lazy"></figure>
+          <h3>Štěně v novém domově</h3>
+          <p>Štěně potřebuje klid, pohyb s&nbsp;mírou a&nbsp;hodně času s&nbsp;lidmi. S chovatelem můžete být v&nbsp;kontaktu i&nbsp;po odběru.</p>
+        </li>
+        <li class="mo-ph__ch">
+          <figure class="mo-ph__pic"><img src="foto/bakko-podzim.jpg" alt="Mladý slovenský čuvač leží v podzimním listí" width="1800" height="1195" loading="lazy"></figure>
+          <h3>Mladý pes</h3>
+          <p>Povahou dospívá čuvač až kolem dvou až tří let. V tom čase se vyplatí trpělivá a&nbsp;důsledná výchova.</p>
+        </li>
+        <li class="mo-ph__ch">
+          <figure class="mo-ph__pic"><img src="foto/only-les.jpg" alt="Dospělý slovenský čuvač leží v lese a pozoruje okolí" width="1800" height="1196" loading="lazy"></figure>
+          <h3>Dospělý pes, strážce rodiny</h3>
+          <p>Dospělý čuvač je klidný, ostražitý a&nbsp;rodině velmi oddaný. Cizí lidi si nejdřív pozorně prohlédne.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- 4 · plemeno (picture-develops) -->
+  <section class="screen g-paper" id="plemeno" aria-labelledby="plemeno-h">
+    <div class="wrap grid breed2">
+      <div class="text">
+        <div class="head">
+          <h2 id="plemeno-h">Plemeno slovenský čuvač</h2>
+          <p>Horský pastevecký pes ze Slovenska. Po staletí hlídal stáda ovcí před vlky a&nbsp;medvědy, dnes hlídá hlavně dům a&nbsp;rodinu.</p>
+        </div>
+        <dl class="facts2">
+          <dt>Uznání</dt><dd>FCI č. 142, skupina 1</dd>
+          <dt>Výška</dt><dd>psi 62–70 cm, feny 59–65 cm</dd>
+          <dt>Hmotnost</dt><dd>psi 36–44 kg, feny 31–37 kg</dd>
+          <dt>Srst</dt><dd>bílá, hustá, s&nbsp;podsadou</dd>
+        </dl>
+        <a class="link" href="https://www.fci.be/Nomenclature/Standards/142g01-en.pdf">Přečíst standard plemene <span class="arrow" aria-hidden="true">→</span></a>
+      </div>
+      <figure class="pic" data-moment="picture-develops">
+        <img src="foto/asta-trava.jpg" alt="Slovenský čuvač sedí ve vysoké trávě na okraji lesa" width="1800" height="1350" loading="lazy">
+      </figure>
+    </div>
+  </section>
+
+  <!-- 5 · akce -->
+  <section class="screen g-dark" id="akce" aria-labelledby="akce-h">
+    <div class="wrap grid events2">
+      <div class="text">
+      <div class="head">
+        <h2 id="akce-h">Výstavy a akce v roce 2027</h2>
+        <p>Setkání, bonitace, tábor i klubová výstava. Přijet může každý, i&nbsp;bez psa.</p>
+      </div>
+      <ul class="ev" data-assumed>
+        <li><a href="#akce"><span class="d">23. 1.<small>sobota</small></span><span><h3>Zimní čuvačí setkání</h3><p>Krkonoše, procházka se psy a společný oběd</p></span><span class="arr" aria-hidden="true">→</span></a></li>
+        <li><a href="#akce"><span class="d">17. 4.<small>sobota</small></span><span><h3>Jarní bonitace</h3><p>Brno, přihlášky do 31. března</p></span><span class="arr" aria-hidden="true">→</span></a></li>
+        <li><a href="#akce"><span class="d">12. 7.<small>týden</small></span><span><h3>Letní výcvikový tábor</h3><p>Vysočina, výcvik pro psy i majitele</p></span><span class="arr" aria-hidden="true">→</span></a></li>
+        <li><a href="#akce"><span class="d">18. 9.<small>sobota</small></span><span><h3>Klubová výstava 2027</h3><p>Místo upřesníme na jaře</p></span><span class="arr" aria-hidden="true">→</span></a></li>
+      </ul>
+      </div>
+      <figure class="pic"><img src="foto/pes-coudy.jpg" alt="Slovenský čuvač klusá po trávníku" loading="lazy"></figure>
+    </div>
+  </section>
+
+  <!-- 6 · aktuality -->
+  <section class="screen g-surface" id="aktuality" aria-labelledby="aktuality-h">
+    <div class="wrap">
+      <div class="head"><h2 id="aktuality-h">Aktuality z klubu</h2></div>
+      <div class="grid news2">
+        <a class="big" href="#aktuality">
+          <div class="ph"><img src="foto/stenata-vrh.jpg" alt="Pět štěňat slovenského čuvače sedí vedle sebe na červené dece" loading="lazy"></div>
+          <time datetime="2026-09-11">11. září 2026</time>
+          <h3>Nová chovatelská stanice Z&nbsp;Obory Fila</h3>
+        </a>
+        <div class="list-col">
+          <ul class="list">
+            <li><a href="#aktuality"><time datetime="2026-09-20">20. září 2026</time><h3>Výsledky klubové výstavy 2026</h3><p>Kompletní výsledky všech tříd a fotky vítězů.</p></a></li>
+            <li><a href="#aktuality" data-assumed><time datetime="2026-07-18">18. července 2026</time><h3>Termíny bonitací na podzim</h3><p>Dva termíny, v Brně a v Praze. Přihlášky posílejte poradci chovu.</p></a></li>
+          </ul>
+          <p class="more"><a class="link" href="#aktuality">Zobrazit všechny aktuality <span class="arrow" aria-hidden="true">→</span></a></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7 · psi -->
+  <section class="screen g-paper" id="psi" aria-labelledby="psi-h">
+    <div class="wrap grid dogs2">
+      <div class="text">
+        <div class="head">
+          <h2 id="psi-h">Chovní psi a feny</h2>
+          <p>U každého psa najdete rodiče, zdravotní vyšetření a&nbsp;kontakt na majitele.</p>
+        </div>
+        <a class="btn btn-outline" href="psi.html">Zobrazit všechny psy <span class="arrow" aria-hidden="true">→</span></a>
+      </div>
+      <div class="wall" data-assumed>
+        <a href="pes.html"><div class="ph"><img src="foto/pes-hela.jpg" alt="Fena Hela ze Starého Vráta" loading="lazy"></div><b>Hela ze Starého Vráta</b></a>
+        <a href="pes.html"><div class="ph"><img src="foto/pes-armin.jpg" alt="Pes Armin z Petroupíma" loading="lazy"></div><b>Armin z Petroupíma</b></a>
+        <a href="pes.html"><div class="ph"><img src="foto/pes-bastien.jpg" alt="Pes Bastien Tatranská perla" loading="lazy"></div><b>Bastien Tatranská perla</b></a>
+        <a href="pes.html"><div class="ph"><img src="foto/pes-bonny.jpg" alt="Fena Bonny Šťastná budoucnost" loading="lazy"></div><b>Bonny Šťastná budoucnost</b></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8 · klub -->
+  <section class="screen g-warm" id="klub" aria-labelledby="klub-h">
+    <div class="wrap grid club">
+      <div class="text">
+        <div class="head">
+          <h2 id="klub-h">Členství v klubu</h2>
+          <p>Členem může být každý, kdo má slovenského čuvače rád, i&nbsp;bez vlastního psa.</p>
+        </div>
+        <ol class="steps2">
+          <li><div><b>Vyplňte přihlášku</b><span>Přímo na webu, zabere asi 5 minut.</span></div></li>
+          <li><div><b>Zaplaťte členský příspěvek</b><span>Číslo účtu a částku vám pošleme e-mailem.</span></div></li>
+          <li><div><b>Vítejte v klubu</b><span>Do týdne vás zařadíme mezi členy.</span></div></li>
+        </ol>
+        <a class="btn btn-primary" href="#klub">Podat přihlášku <span class="arrow" aria-hidden="true">→</span></a>
+      </div>
+      <figure class="pic"><img src="foto/pes-egar.jpg" alt="Slovenský čuvač stojí ve výstavním postoji na trávníku" loading="lazy"></figure>
+    </div>
+  </section>
+</main>
+
+<!-- 9 · závěr a patička v jedné obrazovce -->
+<footer class="closing" aria-labelledby="close-h">
+  <div class="wrap">
+    <div class="close-row">
+      <p class="year" aria-hidden="true">1933</p>
+      <div class="text">
+        <h2 id="close-h">Poradíme vám s&nbsp;výběrem štěněte</h2>
+        <p>Klub pomáhá zájemcům od roku 1933. Napište, co hledáte, a&nbsp;doporučíme chovatele s&nbsp;plánovaným vrhem.</p>
+        <div class="hero-actions">
+          <a class="btn btn-light" href="#stenata">Najít štěně <span class="arrow" aria-hidden="true">→</span></a>
+          <a class="btn btn-ghost-light" href="mailto:klub@slovenskycuvac.example">Napsat klubu</a>
+        </div>
+      </div>
+    </div>
+    <div class="foot">
+      <div class="foot-cols">
+        <div><h4>Štěňata a chov</h4><ul><li><a href="#stenata">Aktuální vrhy</a></li><li><a href="psi.html">Chovní psi a feny</a></li><li><a href="#akce">Bonitace</a></li></ul></div>
+        <div><h4>Plemeno</h4><ul><li><a href="#plemeno">O plemeni</a></li><li><a href="#zivot">První roky čuvače</a></li><li><a href="https://www.fci.be/Nomenclature/Standards/142g01-en.pdf">Standard FCI</a></li></ul></div>
+        <div><h4>Klub</h4><ul><li><a href="#klub">Členství</a></li><li><a href="#akce">Kalendář akcí</a></li><li><a href="#aktuality">Aktuality</a></li></ul></div>
+        <div><h4>Sledujte nás</h4><ul><li><a href="https://www.facebook.com/SlovenskyCuvacClubCzechRepublic">Facebook</a></li><li><a href="https://www.instagram.com/slovenskycuvaccz/">Instagram</a></li></ul></div>
+      </div>
+      <div class="legal">
+        <span>© 2026 Klub chovatelů slovenských čuvačů</span>
+        <span>Návrh webu: vrhy, akce a údaje o psech jsou zatím ukázkové.</span>
+        <a href="sprava.html">Správa webu</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const btn = document.querySelector('.menu-btn'), nav = document.getElementById('nav');
+  btn.addEventListener('click', () => { const o = nav.classList.toggle('open'); btn.setAttribute('aria-expanded', o); btn.textContent = o ? 'Zavřít' : 'Menu'; });
+  nav.addEventListener('click', e => { if (e.target.closest('a')) { nav.classList.remove('open'); btn.setAttribute('aria-expanded', false); btn.textContent = 'Menu'; } });
+</script>
+<script type="module" src="assets/moments/moments.js"></script>
+</body>
+</html>

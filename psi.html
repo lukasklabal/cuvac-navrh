@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Chovní psi a feny · KCHSČ</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-row">
+    <a class="brand" href="index.html">
+      <img src="foto/logo-klub.jpg" alt="">
+      <span class="brand-name">Klub chovatelů slovenských čuvačů</span>
+    </a>
+    <button class="btn btn-outline menu-btn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav class="main-nav" id="nav" aria-label="Hlavní menu">
+      <ul>
+        <li><a href="index.html#stenata">Štěňata</a></li>
+        <li><a href="index.html#plemeno">Plemeno</a></li>
+        <li><a href="index.html#akce">Akce</a></li>
+        <li><a href="psi.html" aria-current="page">Naši psi</a></li>
+        <li><a href="index.html#klub">Klub</a></li>
+      </ul>
+    </nav>
+    <a class="btn btn-primary header-cta" href="index.html#stenata">Najít štěně</a>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="page-head">
+    <p class="breadcrumb"><a href="index.html">Úvod</a> › Naši psi</p>
+    <h1 style="font-size:clamp(2.6rem,1.6rem + 3.6vw,4.5rem)">Chovní psi a feny</h1>
+    <p class="lead">Psi a feny zařazení do chovu klubu. Klikněte na fotku a uvidíte rodiče, zdravotní vyšetření a kontakt na majitele.</p>
+  </div>
+
+  <div class="toolbar">
+    <div class="segmented" role="group" aria-label="Zobrazit">
+      <button type="button" data-filter="vse" aria-pressed="true">Všichni</button>
+      <button type="button" data-filter="pes" aria-pressed="false">Psi</button>
+      <button type="button" data-filter="fena" aria-pressed="false">Feny</button>
+    </div>
+    <label class="search" for="hledat">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      <input id="hledat" type="search" placeholder="Hledat podle jména nebo stanice">
+    </label>
+  </div>
+
+  <div class="dogs" id="dogs" style="padding-bottom:96px">
+    <a class="dog" href="pes.html" data-sex="fena">
+      <div class="dog-photo"><img src="foto/pes-hela.jpg" alt=""><span class="dog-sex">Fena</span></div>
+      <h3>Hela ze Starého Vráta</h3>
+      <p class="kennel">Narozena 2012 · majitel z Plzeňského kraje</p>
+      <div class="facts-inline"><span class="chip chip-ok">Chovná</span><span class="chip chip-light">DKK 0/0</span></div>
+    </a>
+    <a class="dog" href="pes.html" data-sex="pes">
+      <div class="dog-photo"><img src="foto/pes-armin.jpg" alt=""><span class="dog-sex">Pes</span></div>
+      <h3>Armin z Petroupíma</h3>
+      <p class="kennel">Narozen 2013 · majitel ze Středočeského kraje</p>
+      <div class="facts-inline"><span class="chip chip-ok">Chovný</span><span class="chip chip-light">DKK 0/0</span></div>
+    </a>
+    <a class="dog" href="pes.html" data-sex="pes">
+      <div class="dog-photo"><img src="foto/pes-bastien.jpg" alt=""><span class="dog-sex">Pes</span></div>
+      <h3>Bastien Tatranská perla</h3>
+      <p class="kennel">Narozen 2013 · majitel z Vysočiny</p>
+      <div class="facts-inline"><span class="chip chip-ok">Chovný</span><span class="chip chip-light">DKK 1/0</span></div>
+    </a>
+    <a class="dog" href="pes.html" data-sex="fena">
+      <div class="dog-photo"><img src="foto/pes-bonny.jpg" alt=""><span class="dog-sex">Fena</span></div>
+      <h3>Bonny Šťastná budoucnost</h3>
+      <p class="kennel">Narozena 2013 · majitel z Libereckého kraje</p>
+      <div class="facts-inline"><span class="chip chip-ok">Chovná</span><span class="chip chip-light">DKK 0/0</span></div>
+    </a>
+    <a class="dog" href="pes.html" data-sex="pes">
+      <div class="dog-photo"><img src="foto/pes-egar.jpg" alt=""><span class="dog-sex">Pes</span></div>
+      <h3>Egar Tatranská perla</h3>
+      <p class="kennel">Narozen 2014 · majitel z Jihomoravského kraje</p>
+      <div class="facts-inline"><span class="chip chip-ok">Chovný</span><span class="chip chip-light">DKK 0/1</span></div>
+    </a>
+    <a class="dog" href="pes.html" data-sex="pes">
+      <div class="dog-photo"><img src="foto/pes-coudy.jpg" alt=""><span class="dog-sex">Pes</span></div>
+      <h3>Coudy Bratroňské štěstí</h3>
+      <p class="kennel">Narozen 2012 · majitel z Pardubického kraje</p>
+      <div class="facts-inline"><span class="chip chip-light">Ukončená chovnost</span></div>
+    </a>
+    <p class="empty-state" id="empty" hidden>Žádný pes ani fena neodpovídá hledání. Zkuste jiné jméno.</p>
+  </div>
+</main>
+
+<div class="ornament" aria-hidden="true"></div>
+<footer class="site-footer">
+  <div class="wrap footer-bottom">
+    <span>© 2026 Klub chovatelů slovenských čuvačů</span>
+    <span>Návrh webu: údaje o psech jsou zatím ukázkové.</span>
+    <a href="sprava.html">Správa webu</a>
+  </div>
+</footer>
+
+<script>
+  const btn = document.querySelector('.menu-btn'), nav = document.getElementById('nav');
+  btn.addEventListener('click', () => { const o = nav.classList.toggle('open'); btn.setAttribute('aria-expanded', o); btn.textContent = o ? 'Zavřít' : 'Menu'; });
+
+  const dogs = [...document.querySelectorAll('.dog')], q = document.getElementById('hledat'), empty = document.getElementById('empty');
+  let filter = 'vse';
+  const norm = s => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
+  function apply() {
+    const term = norm(q.value.trim()); let shown = 0;
+    dogs.forEach(d => { const ok = (filter === 'vse' || d.dataset.sex === filter) && norm(d.textContent).includes(term); d.hidden = !ok; if (ok) shown++; });
+    empty.hidden = shown > 0;
+  }
+  document.querySelectorAll('[data-filter]').forEach(b => b.addEventListener('click', () => {
+    filter = b.dataset.filter;
+    document.querySelectorAll('[data-filter]').forEach(x => x.setAttribute('aria-pressed', x === b));
+    apply();
+  }));
+  q.addEventListener('input', apply);
+</script>
+</body>
+</html>
