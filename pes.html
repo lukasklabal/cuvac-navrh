@@ -5,11 +5,15 @@
 <meta name="robots" content="noindex, nofollow">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Hela ze Starého Vráta · KCHSČ</title>
+<script>var t=new URLSearchParams(location.search).get('theme');if(t)document.documentElement.dataset.theme=t</script>
 <link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="home.css">
+<link rel="stylesheet" href="sub.css">
 </head>
-<body>
+<body class="dogs-page">
+<a class="skip" href="#obsah">Přeskočit na obsah</a>
 
-<header class="site-header">
+<header class="site-header nav">
   <div class="wrap header-row">
     <a class="brand" href="index.html">
       <img src="foto/logo-klub.jpg" alt="">
@@ -18,23 +22,24 @@
     <button class="btn btn-outline menu-btn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
     <nav class="main-nav" id="nav" aria-label="Hlavní menu">
       <ul>
-        <li><a href="index.html#stenata">Štěňata</a></li>
-        <li><a href="index.html#plemeno">Plemeno</a></li>
-        <li><a href="index.html#akce">Akce</a></li>
-        <li><a href="psi.html" aria-current="page">Naši psi</a></li>
-        <li><a href="index.html#klub">Klub</a></li>
+        <li><a href="aktuality.html">Aktuality</a></li>
+        <li><a href="plemeno.html">Plemeno</a></li>
+        <li><a href="chov.html" aria-current="page">Chov</a></li>
+        <li><a href="akce.html">Akce</a></li>
+        <li><a href="klub.html">Klub</a></li>
+        <li class="nav-cta-m"><a href="stenata.html">Štěňata</a></li>
       </ul>
     </nav>
-    <a class="btn btn-primary header-cta" href="index.html#stenata">Najít štěně</a>
+    <a class="btn btn-primary header-cta" href="stenata.html">Najít štěně</a>
   </div>
 </header>
 
-<main class="wrap">
+<main class="wrap" id="obsah">
   <div class="page-head" style="padding-bottom:28px">
-    <p class="breadcrumb"><a href="index.html">Úvod</a> › <a href="psi.html">Naši psi</a> › Hela ze Starého Vráta</p>
+    <p class="crumbs"><a href="index.html">Úvod</a><span aria-hidden="true">/</span><a href="chov.html">Chov</a><span aria-hidden="true">/</span><a href="psi.html">Chovní psi a feny</a><span aria-hidden="true">/</span>Hela ze Starého Vráta</p>
   </div>
 
-  <div class="dog-detail">
+  <div class="dog-detail" data-assumed>
     <div>
       <img class="gallery-main" id="main-photo" src="foto/pes-hela.jpg" alt="Fena Hela ze Starého Vráta stojí na trávě">
       <div class="thumbs">
@@ -64,25 +69,43 @@
         <h3 style="font-size:1.375rem">Majitel a chovatelská stanice</h3>
         <p class="row"><b>Stanice</b> ze Starého Vráta</p>
         <p class="row"><b>Kraj</b> Plzeňský</p>
-        <p class="row"><b>Telefon</b> 777 000 000</p>
-        <a class="btn btn-primary" href="#" style="justify-self:start">Napsat majiteli <span class="arrow" aria-hidden="true">→</span></a>
+        <p class="row"><b>E-mail</b> stary-vrat@slovenskycuvac.example</p>
+        <a class="btn btn-primary" href="mailto:stary-vrat@slovenskycuvac.example" style="justify-self:start">Napsat majiteli <span class="arrow" aria-hidden="true">→</span></a>
       </div>
     </div>
   </div>
 </main>
 
-<div class="ornament" aria-hidden="true"></div>
-<footer class="site-footer">
-  <div class="wrap footer-bottom">
-    <span>© 2026 Klub chovatelů slovenských čuvačů</span>
-    <span>Návrh webu: údaje o feně jsou zatím ukázkové.</span>
-    <a href="sprava.html">Správa webu</a>
+<footer class="site-foot" aria-labelledby="foot-h">
+  <div class="wrap">
+    <div class="foot-top">
+      <div class="text">
+        <h2 id="foot-h">Poradíme vám s&nbsp;výběrem štěněte</h2>
+        <p>Napište, co hledáte, a&nbsp;doporučíme chovatele s&nbsp;plánovaným vrhem.</p>
+      </div>
+      <div class="hero-actions">
+        <a class="btn btn-light" href="stenata.html">Najít štěně <span class="arrow" aria-hidden="true">→</span></a>
+        <a class="btn btn-ghost-light" href="mailto:klub@slovenskycuvac.example">Napsat klubu</a>
+      </div>
+    </div>
+    <div class="foot">
+      <div class="foot-cols">
+        <div><h4>Plemeno a chov</h4><ul><li><a href="plemeno.html#standard">Standard plemene</a></li><li><a href="chov.html#bonitace">Bonitace</a></li><li><a href="psi.html">Chovní psi a feny</a></li></ul></div>
+        <div><h4>Štěňata</h4><ul><li><a href="stenata.html#vrhy">Narozená štěňata</a></li><li><a href="stenata.html#planovane">Plánované vrhy</a></li><li><a href="stenata.html#rady">Jak vybrat štěně</a></li></ul></div>
+        <div><h4>Klub</h4><ul><li><a href="klub.html#clenstvi">Členství</a></li><li><a href="akce.html#kalendar">Kalendář akcí</a></li><li><a href="klub.html#kontakty">Kontakty</a></li></ul></div>
+        <div><h4>Sledujte nás</h4><ul><li><a href="https://www.facebook.com/SlovenskyCuvacClubCzechRepublic">Facebook</a></li><li><a href="https://www.instagram.com/slovenskycuvaccz/">Instagram</a></li></ul></div>
+      </div>
+      <div class="legal">
+        <span>© 2026 Klub chovatelů slovenských čuvačů</span>
+        <span>Návrh webu: vrhy, akce, dokumenty a údaje o psech jsou zatím ukázkové.</span>
+        <a href="sprava.html">Správa webu</a>
+      </div>
+    </div>
   </div>
 </footer>
 
+<script src="site.js"></script>
 <script>
-  const btn = document.querySelector('.menu-btn'), nav = document.getElementById('nav');
-  btn.addEventListener('click', () => { const o = nav.classList.toggle('open'); btn.setAttribute('aria-expanded', o); btn.textContent = o ? 'Zavřít' : 'Menu'; });
   const main = document.getElementById('main-photo');
   document.querySelectorAll('.thumbs button').forEach(b => b.addEventListener('click', () => {
     main.src = b.dataset.src;

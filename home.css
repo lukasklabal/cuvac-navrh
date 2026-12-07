@@ -87,7 +87,38 @@
 .enter-run [data-enter-after] { opacity: 1; transform: none; transition: opacity 520ms var(--ease-out) var(--d, 0ms), transform 520ms var(--ease-out) var(--d, 0ms); }
 .enter-run .hero-pic > img { transform: none; transition: transform 1100ms var(--ease-out); }
 
-/* ---------- 2 · štěňata ---------- */
+/* ---------- 2 · rozcestník (celý web v pěti částech) ---------- */
+.index { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--line); }
+.index li { border-bottom: 1px solid var(--line); }
+.index a {
+  display: grid; grid-template-columns: 56px minmax(0, 4fr) minmax(0, 5fr) 112px 52px; align-items: center; gap: var(--gap);
+  min-height: 100px; padding-block: 12px; text-decoration: none; color: inherit;
+}
+.index .n { font-family: var(--font-display); font-size: 1.125rem; color: var(--accent-ink); font-variant-numeric: tabular-nums; }
+.index .t { font-family: var(--font-display); font-size: clamp(2.25rem, 1rem + 2.6vw, 3.5rem); line-height: 1; letter-spacing: -0.03em; font-variation-settings: "opsz" 144; transition: transform .45s var(--ease-out); }
+.index .d { color: var(--ink-soft); font-size: 1.0625rem; line-height: 1.45; max-width: 42ch; }
+.index .th { width: 112px; height: 76px; border-radius: 12px; overflow: hidden; opacity: 0; transform: scale(.9); transition: opacity .3s ease, transform .5s var(--ease-out); }
+.index .th img { width: 100%; height: 100%; object-fit: cover; }
+.index .arr { width: 52px; height: 52px; border-radius: 50%; border: 1px solid var(--line); display: grid; place-items: center; transition: background-color .2s, color .2s, border-color .2s, transform .3s var(--ease-out); }
+.index a:hover .t { transform: translateX(10px); }
+.index a:hover .th { opacity: 1; transform: none; }
+.index a:hover .arr { background: var(--ink); color: var(--surface); border-color: var(--ink); transform: translateX(4px); }
+@media (hover: none) { .index .th { opacity: 1; transform: none; } }
+@media (max-width: 1023px) {
+  .index a { grid-template-columns: 44px minmax(0, 1fr) 52px; row-gap: 6px; padding-block: 18px; }
+  .index .t { grid-column: 2; }
+  .index .d { grid-column: 2; grid-row: 2; }
+  .index .th { display: none; }
+  .index .arr { grid-column: 3; grid-row: 1 / span 2; }
+}
+@media (max-width: 639px) {
+  .index a { grid-template-columns: 32px minmax(0, 1fr) 44px; gap: 6px 12px; padding-block: 16px; }
+  .index .t { font-size: 2rem; }
+  .index .d { font-size: 1rem; }
+  .index .arr { width: 44px; height: 44px; }
+}
+
+/* ---------- 3 · štěňata ---------- */
 .litters { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--gap); }
 .litter {
   background: var(--surface); border-radius: var(--r-lg); overflow: hidden; display: flex; flex-direction: column;
@@ -186,7 +217,7 @@
 .club .text .head { margin-bottom: 0; }
 .club .steps2 { width: 100%; list-style: none; margin: 0; padding: 0; counter-reset: s; }
 .club .steps2 li { counter-increment: s; display: grid; grid-template-columns: 56px minmax(0, 1fr); gap: 16px; padding-block: 18px; border-top: 1px solid color-mix(in srgb, var(--brass) 35%, transparent); }
-.club .steps2 li::before { content: counter(s, decimal-leading-zero); font-family: var(--font-display); font-size: 1.75rem; line-height: 1; color: #85601f; }
+.club .steps2 li::before { content: counter(s, decimal-leading-zero); font-family: var(--font-display); font-size: 1.75rem; line-height: 1; color: var(--accent-ink); }
 .club .steps2 b { display: block; font-size: 1.25rem; font-weight: 600; margin-bottom: 2px; }
 .club .steps2 span { color: var(--ink-soft); }
 .club .pic { grid-column: 7 / span 6; margin: 0; border-radius: var(--r-lg); overflow: hidden; max-height: 708px; min-height: 420px; }

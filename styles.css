@@ -37,6 +37,7 @@
   --nav: 76px;
   --gutter-l: 0px;
   --gutter-r: 0px;
+  --accent-ink: #85601f;  /* mosaz pro drobný text a čísla */
 }
 
 @media (prefers-color-scheme: dark) {
@@ -45,6 +46,7 @@
     --spruce: #0a110d; --spruce-2: #1c2a22; --on-dark: #f1f0e8; --on-dark-soft: #aab5ab;
     --moss: #9cc0a5; --brass: #d6aa5c; --brass-soft: #3a2f1b;
     --btn-bg: #ece6d4; --btn-fg: #15201a; --focus: #d6aa5c; --ok: #7fcf9b; --ok-soft: #1b3324;
+    --accent-ink: #d6aa5c;
     color-scheme: dark;
   }
 }
@@ -53,6 +55,7 @@
   --spruce: #0a110d; --spruce-2: #1c2a22; --on-dark: #f1f0e8; --on-dark-soft: #aab5ab;
   --moss: #9cc0a5; --brass: #d6aa5c; --brass-soft: #3a2f1b;
   --btn-bg: #ece6d4; --btn-fg: #15201a; --focus: #d6aa5c; --ok: #7fcf9b; --ok-soft: #1b3324;
+  --accent-ink: #d6aa5c;
   color-scheme: dark;
 }
 
@@ -130,9 +133,13 @@ body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-a
 .main-nav a[aria-current="page"] { background: var(--spruce); color: var(--on-dark); }
 .menu-btn { display: none; }
 .header-cta { min-height: 48px; padding: 0 20px; font-size: 1rem; }
+.nav-cta-m { display: none; }
+.skip { position: absolute; left: 16px; top: -100px; z-index: 100; padding: 12px 20px; border-radius: 999px; background: var(--btn-bg); color: var(--btn-fg); font-weight: 600; text-decoration: none; }
+.skip:focus { top: 12px; }
 
 @media (max-width: 1100px) {
   .header-cta { display: none; }
+  .nav-cta-m { display: block; }
 }
 @media (max-width: 900px) {
   .menu-btn { display: inline-flex; min-height: 48px; padding: 0 20px; font-size: 1rem; }
